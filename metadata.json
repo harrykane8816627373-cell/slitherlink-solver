@@ -1,0 +1,5 @@
+{
+  "name": "Slitherlink Solver",
+  "description": "A tool to solve 5x5 Slitherlink (数回) puzzles.",
+  "requestFramePermissions": []
+}
